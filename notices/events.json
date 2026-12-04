@@ -1,0 +1,47 @@
+{
+ "tagClass": "event-tag",
+ "events": [
+  {
+   "label": "커튼콜 위크",
+   "url": "https://x.com/Knowerscompany/status/2113451398876778630?s=20",
+   "src": "2113451398876778630",
+   "from": "11/10",
+   "to": "11/15"
+  },
+  {
+   "label": "첫공 무대인사",
+   "url": "https://x.com/Knowerscompany/status/2113451398876778630?s=20",
+   "src": "2113451398876778630",
+   "from": "11/10",
+   "to": "11/12"
+  },
+  {
+   "label": "쿠폰팩 증정",
+   "url": "https://x.com/Knowerscompany/status/2118199127523643491?s=20",
+   "src": "2118199127523643491",
+   "from": "11/17",
+   "to": "11/22"
+  },
+  {
+   "label": "스페셜 커튼콜",
+   "url": "https://x.com/Knowerscompany/status/2122872418637091195?s=20",
+   "src": "2122872418637091195",
+   "from": "11/24",
+   "to": "11/29"
+  },
+  {
+   "label": "포토카드 증정",
+   "url": "https://x.com/Knowerscompany/status/2126198032396124547?s=20",
+   "src": "2126198032396124547",
+   "from": "12/1",
+   "to": "12/6"
+  },
+  {
+   "label": "사인회",
+   "url": "https://x.com/Knowerscompany/status/2123627400281919587?s=20",
+   "src": "2123627400281919587",
+   "from": "12/10",
+   "to": "12/13"
+  }
+ ]
+}
