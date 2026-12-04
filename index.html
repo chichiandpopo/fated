@@ -25,8 +25,17 @@ body{font-family:'Noto Sans KR',sans-serif;color:var(--parch);min-height:100vh;p
 
 /* ---------- HERO ---------- */
 .hero{text-align:center;padding:4px 0;}
-.hero-art{width:62%;max-width:300px;margin:6px auto 0;aspect-ratio:987/1236;border-radius:6px;overflow:hidden;background:#141b2b url(hero.webp) center/cover no-repeat;
-  box-shadow:0 12px 32px rgba(0,0,0,0.5);outline:1px solid rgba(169,135,90,0.45);outline-offset:4px;}
+.hero-mark{position:relative;padding:30px 0 8px;margin-top:4px;}
+.hero-musical{font-family:'Cinzel',serif;font-weight:700;font-size:10px;letter-spacing:6px;color:var(--bronze);}
+.hero-lock{position:relative;width:70%;max-width:390px;margin:12px auto 0;}
+.hero-logo{display:block;width:100%;filter:drop-shadow(0 6px 14px rgba(0,0,0,.55));}
+.hero-emblem{display:block;width:46%;margin:-30% auto 0;position:relative;filter:drop-shadow(0 10px 18px rgba(0,0,0,.6));}
+.hero-greek{position:relative;margin-top:14px;font-family:'Cinzel',serif;font-size:11px;letter-spacing:2px;color:var(--silver);opacity:.75;font-style:italic;}
+.hero-copy{font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:14px;color:var(--parch);letter-spacing:1px;margin-top:2px;}
+.hero-cast{display:flex;justify-content:center;align-items:stretch;gap:14px;margin-top:16px;font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:12px;line-height:1.7;color:#cfc8b8;}
+.hero-cast div{min-width:78px;}
+.hero-cast b{display:block;font-family:'Cinzel',serif;font-size:8.5px;letter-spacing:2px;color:var(--bronze);margin-bottom:3px;}
+.hero-cast i{width:1px;background:linear-gradient(180deg,transparent,rgba(169,135,90,.6),transparent);}
 .venue-line{display:inline-block;margin-top:20px;padding:7px 18px;border:1px solid var(--bronze);border-radius:2px;
   font-family:'Cinzel',serif;font-weight:700;font-size:12.5px;letter-spacing:1px;color:var(--bronze-l);}
 .venue-line i{font-style:normal;color:var(--bronze-d);margin:0 8px;}
@@ -206,7 +215,13 @@ P.createPattern=function(img,rep){if(img&&('width' in img)&&(!img.width||!img.he
 <div class="page">
 
   <header class="hero">
-    <div class="hero-art" role="img" aria-label="뮤지컬 페이티드 메인 포스터"></div>
+    <div class="hero-mark">
+      <div class="hero-musical">M U S I C A L</div>
+      <div class="hero-lock"><img class="hero-logo" src="img/logo.png" alt="FATED"><img class="hero-emblem" src="img/emblem_hero.png" alt=""></div>
+      <div class="hero-greek">Μοῖρα κέκληκέ σε.</div>
+    </div>
+    <div class="hero-copy">숙명과 엮인, 숙명처럼 엮인 세 사람의 이야기</div>
+    <div class="hero-cast"><div><b>ACHILLES</b>박규원<br>신주협<br>박준형</div><i></i><div><b>PATROCLUS</b>반정모<br>조은성<br>김재한</div><i></i><div><b>HECTOR</b>이동수<br>조민호<br>신수빈</div></div>
     <div class="venue-line">2026.11.3 – 2027.1.24<i>|</i><span>링크아트센터드림 드림2관</span></div>
     <div class="ticket-row" id="ticketRow"></div>
     <div class="info-row">
