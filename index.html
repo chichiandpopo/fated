@@ -68,7 +68,7 @@ body{font-family:'Noto Sans KR',sans-serif;color:var(--parch);min-height:100vh;p
 .fgroup.all{display:flex;justify-content:center;margin-bottom:8px;}
 .fgl{font-size:10.5px;font-weight:700;color:var(--bronze-d);text-align:right;letter-spacing:-0.3px;font-family:'Nanum Myeongjo',serif;}
 .frow{display:flex;gap:4px;flex-wrap:wrap;}
-.fb2{padding:4px 11px;border-radius:2px;font-size:11px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap;
+.fb2{padding:5px 11px;border-radius:2px;font-size:11.5px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap;
   background:var(--bg);color:var(--fg);border:1px solid var(--line);transition:all 0.12s;}
 .join-note{font-size:8.5px;font-weight:500;margin-left:3px;opacity:0.75;}
 .fb2.active{background:var(--act);color:#fff;border-color:var(--act);}
@@ -78,28 +78,37 @@ body{font-family:'Noto Sans KR',sans-serif;color:var(--parch);min-height:100vh;p
 
 /* ---------- table ---------- */
 .table-wrap{background:var(--parch2);border-radius:4px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,0.35);color:var(--ink);}
-.row{display:grid;grid-template-columns:46px repeat(3,minmax(0,1fr)) 62px 18px;gap:2px;padding:6px 5px 5px;border-top:1px solid #ddd3bf;align-items:center;}
+.row{display:grid;grid-template-columns:40px 16px 32px repeat(3,minmax(0,1fr)) 58px 18px;gap:2px;padding:6px 4px 5px;border-top:1px solid #ddd3bf;align-items:center;}
 .row.hidden{display:none;}
 .row.header-row{background:var(--navy);border-top:none;padding:8px 6px;}
-.row.header-row .cell{color:var(--bronze-l);font-weight:700;font-size:11px;font-family:'Nanum Myeongjo',serif;}
+.row.header-row .cell{color:var(--bronze-l);font-weight:700;font-size:10px;font-family:'Nanum Myeongjo',serif;letter-spacing:-.5px;white-space:nowrap;}
 .cell{text-align:center;font-size:11px;min-width:0;}
 .cell.info{text-align:left;line-height:1.25;}
+.cell.date{text-align:left;line-height:1.2;min-width:0;}
+.cell.date .event-tag{white-space:normal;line-height:1.25;word-break:keep-all;}
+.cell.date .event-tag.pv{font-family:'Noto Sans KR',sans-serif;letter-spacing:0;font-size:8px;}
+.cell.date .d{font-weight:700;font-size:10.5px;}
+.cell.day{font-size:10.5px;font-weight:700;color:#6e6455;}
+.cell.time{font-size:10px;font-weight:500;color:#4a4236;}
+.cell.sat,.cell.sat .d{color:var(--blue)!important;}
+.cell.sun,.cell.sun .d{color:var(--red)!important;}
+.cell.mat,.cell.mat .d{color:var(--green)!important;}
 .cell.info .d{font-weight:700;font-size:11.5px;}
 .cell.info .w{font-size:9px;color:#6e6455;font-weight:500;}
 .cell.info.sat .d,.cell.info.sat .w{color:var(--blue);}
 .cell.info.sun .d,.cell.info.sun .w{color:var(--red);}
 .cell.info.mat .d,.cell.info.mat .w{color:var(--green);}
-.event-tag{display:block;font-size:7.5px;font-weight:700;color:var(--bronze-d);margin-top:1px;white-space:nowrap;text-decoration:none;}
+.event-tag{display:block;font-size:8px;font-weight:700;color:var(--bronze-d);margin-top:1px;white-space:nowrap;text-decoration:none;}
 .event-tag.pv{display:inline-block;color:var(--parch);background:var(--bronze-d);border-radius:2px;padding:0 4px;letter-spacing:0.8px;font-family:'Cinzel',serif;}
 .pill{display:inline-block;font-size:10px;font-weight:700;padding:2px 4px;border-radius:2px;white-space:nowrap;max-width:100%;overflow:hidden;line-height:1.4;}
 .fb{display:block;width:fit-content;margin:1px auto 0;font-size:7px;font-weight:700;background:var(--bronze-d);color:#fff;padding:0 4px;border-radius:2px;line-height:1.5;}
 .fb.fb-last{background:#5d5a55;}
-.copy-btn{background:none;border:none;cursor:pointer;font-size:12px;padding:0;width:100%;}
+.copy-btn{background:none;border:none;cursor:pointer;font-size:12px;padding:3px 0;width:100%;}
 .seat-cell{display:flex;flex-direction:column;gap:3px;}
 .seat-input-row{display:flex;gap:2px;}
-.seat-input{flex:1;min-width:0;width:100%;font-size:9px;padding:2px 4px;border:1px solid #cdbf9f;border-radius:2px;background:#fff;color:var(--ink);font-family:inherit;text-align:center;}
+.seat-input{flex:1;min-width:0;width:100%;height:20px;font-size:9px;padding:2px 4px;border:1px solid #cdbf9f;border-radius:2px;background:#fff;color:var(--ink);font-family:inherit;text-align:center;}
 .seat-input:focus{outline:none;border-color:var(--bronze-d);}
-.seat-ok-btn{background:var(--navy);color:var(--bronze-l);border:none;border-radius:2px;font-size:9px;font-weight:700;padding:2px 6px;cursor:pointer;}
+.seat-ok-btn{background:var(--navy);color:var(--bronze-l);border:none;border-radius:2px;font-size:10px;font-weight:700;padding:0 5px;height:20px;cursor:pointer;}
 .seat-tags{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;}
 .seat-tags:empty{display:none;}
 .seat-tag{font-size:9px;font-weight:700;padding:2px 6px;border-radius:2px;cursor:pointer;color:#fff;}
@@ -193,7 +202,7 @@ body{font-family:'Noto Sans KR',sans-serif;color:var(--parch);min-height:100vh;p
   .fb2{font-size:12px;padding:5px 13px;}
   .fgroup{grid-template-columns:86px 1fr;}
   .fgl{font-size:12px;}
-  .row{grid-template-columns:78px repeat(3,minmax(0,1fr)) 110px 28px;gap:5px;padding:8px 10px 7px;}
+  .row{grid-template-columns:70px 30px 52px repeat(3,minmax(0,1fr)) 110px 28px;gap:5px;padding:9px 10px 8px;}
   .row.header-row .cell{font-size:13px;}
   .cell.info .d{font-size:13px;}.cell.info .w{font-size:10px;}
   .pill{font-size:12.5px;padding:2px 8px;}
@@ -424,7 +433,7 @@ document.getElementById('filters').innerHTML=
 
 /* ---------- render: table ---------- */
 (function(){
-  let html=`<div class="row header-row"><div class="cell info">일정</div>${ROLES.map(r=>`<div class="cell">${r.label}</div>`).join('')}<div class="cell">좌석</div><div class="cell"></div></div>`;
+  let html=`<div class="row header-row"><div class="cell">날짜</div><div class="cell">요일</div><div class="cell">시간</div>${ROLES.map(r=>`<div class="cell">${r.label}</div>`).join('')}<div class="cell">좌석</div><div class="cell"></div></div>`;
   let prev=null;
   SHOW_LIST.forEach(s=>{
     const cur=new Date(s.y,s.m-1,s.d);
@@ -438,7 +447,7 @@ document.getElementById('filters').innerHTML=
     prev=cur;
     const isMat=s.dow>=1&&s.dow<=5&&parseInt(s.time)<18;
     const dc=s.dow===6?'sat':(s.dow===0||HOLIDAYS.includes(s.sid.slice(0,4)))?'sun':isMat?'mat':'';
-    const ev=(s.y===YEAR&&s.sid.slice(0,4)<=PREVIEW_UNTIL?'<span class="event-tag pv">PREVIEW</span>':'')+s.ev.map(e=>`<a class="event-tag" href="${e.url||'#'}" target="_blank" rel="noopener">${e.label}</a>`).join('');
+    const ev=(s.y===YEAR&&s.sid.slice(0,4)<=PREVIEW_UNTIL?'<span class="event-tag pv">프리뷰</span>':'')+s.ev.map(e=>`<a class="event-tag" href="${e.url||'#'}" target="_blank" rel="noopener">${e.label}</a>`).join('');
     const cells=ROLES.map((r,i)=>{
       const a=s.cast[i], k=ak(r.key,a), st=ACTOR_STYLE[k];
       let b='';
@@ -447,7 +456,9 @@ document.getElementById('filters').innerHTML=
       return `<div class="cell"><span class="pill" style="background:${st.bg};color:${st.fg}">${a}</span>${b}</div>`;
     }).join('');
     html+=`<div class="row" data-sid="${s.sid}">
-      <div class="cell info ${dc}"><div class="d">${s.m}/${String(s.d).padStart(2,'0')}</div><div class="w">${DOW[s.dow]} ${s.time}</div>${ev}</div>
+      <div class="cell date ${dc}"><div class="d">${s.m}/${String(s.d).padStart(2,'0')}</div>${ev}</div>
+      <div class="cell day ${dc}">${DOW[s.dow]}</div>
+      <div class="cell time ${dc}">${s.time}</div>
       ${cells}
       <div class="cell seat-cell">
         <div class="seat-input-row"><input class="seat-input" id="inp-${s.sid}" inputmode="text" enterkeyhint="done" autocomplete="off" autocapitalize="characters" placeholder="E-12"><button class="seat-ok-btn" onclick="confirmSeat('${s.sid}')">✓</button></div>
