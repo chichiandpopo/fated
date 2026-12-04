@@ -25,7 +25,7 @@ body{font-family:'Noto Sans KR',sans-serif;color:var(--parch);min-height:100vh;p
 
 /* ---------- HERO ---------- */
 .hero{text-align:center;padding:4px 0;}
-.hero-art{width:100%;aspect-ratio:987/1236;border-radius:6px;overflow:hidden;background:#141b2b url(hero.webp) center/cover no-repeat;
+.hero-art{width:62%;max-width:300px;margin:6px auto 0;aspect-ratio:987/1236;border-radius:6px;overflow:hidden;background:#141b2b url(hero.webp) center/cover no-repeat;
   box-shadow:0 12px 32px rgba(0,0,0,0.5);outline:1px solid rgba(169,135,90,0.45);outline-offset:4px;}
 .venue-line{display:inline-block;margin-top:20px;padding:7px 18px;border:1px solid var(--bronze);border-radius:2px;
   font-family:'Cinzel',serif;font-weight:700;font-size:12.5px;letter-spacing:1px;color:var(--bronze-l);}
@@ -69,7 +69,7 @@ body{font-family:'Noto Sans KR',sans-serif;color:var(--parch);min-height:100vh;p
 
 /* ---------- table ---------- */
 .table-wrap{background:var(--parch2);border-radius:4px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,0.35);color:var(--ink);}
-.row{display:grid;grid-template-columns:52px repeat(3,minmax(0,1fr)) 24px;gap:2px;padding:6px 6px 5px;border-top:1px solid #ddd3bf;align-items:center;}
+.row{display:grid;grid-template-columns:46px repeat(3,minmax(0,1fr)) 62px 18px;gap:2px;padding:6px 5px 5px;border-top:1px solid #ddd3bf;align-items:center;}
 .row.hidden{display:none;}
 .row.header-row{background:var(--navy);border-top:none;padding:8px 6px;}
 .row.header-row .cell{color:var(--bronze-l);font-weight:700;font-size:11px;font-family:'Nanum Myeongjo',serif;}
@@ -82,16 +82,17 @@ body{font-family:'Noto Sans KR',sans-serif;color:var(--parch);min-height:100vh;p
 .cell.info.mat .d,.cell.info.mat .w{color:var(--green);}
 .event-tag{display:block;font-size:7.5px;font-weight:700;color:var(--bronze-d);margin-top:1px;white-space:nowrap;text-decoration:none;}
 .event-tag.pv{display:inline-block;color:var(--parch);background:var(--bronze-d);border-radius:2px;padding:0 4px;letter-spacing:0.8px;font-family:'Cinzel',serif;}
-.pill{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 6px;border-radius:2px;white-space:nowrap;max-width:100%;overflow:hidden;line-height:1.4;}
+.pill{display:inline-block;font-size:10px;font-weight:700;padding:2px 4px;border-radius:2px;white-space:nowrap;max-width:100%;overflow:hidden;line-height:1.4;}
 .fb{display:block;width:fit-content;margin:1px auto 0;font-size:7px;font-weight:700;background:var(--bronze-d);color:#fff;padding:0 4px;border-radius:2px;line-height:1.5;}
 .fb.fb-last{background:#5d5a55;}
 .copy-btn{background:none;border:none;cursor:pointer;font-size:12px;padding:0;width:100%;}
-.seat-line{grid-column:1/-1;display:flex;justify-content:flex-end;align-items:center;gap:4px;padding-top:3px;}
+.seat-cell{display:flex;flex-direction:column;gap:3px;}
 .seat-input-row{display:flex;gap:2px;}
-.seat-input{width:90px;font-size:9.5px;padding:2px 4px;border:1px solid #cdbf9f;border-radius:2px;background:#fff;color:var(--ink);font-family:inherit;text-align:center;}
+.seat-input{flex:1;min-width:0;width:100%;font-size:9px;padding:2px 4px;border:1px solid #cdbf9f;border-radius:2px;background:#fff;color:var(--ink);font-family:inherit;text-align:center;}
 .seat-input:focus{outline:none;border-color:var(--bronze-d);}
 .seat-ok-btn{background:var(--navy);color:var(--bronze-l);border:none;border-radius:2px;font-size:9px;font-weight:700;padding:2px 6px;cursor:pointer;}
-.seat-tags{display:flex;flex-wrap:wrap;gap:2px;justify-content:flex-end;}
+.seat-tags{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;}
+.seat-tags:empty{display:none;}
 .seat-tag{font-size:9px;font-weight:700;padding:2px 6px;border-radius:2px;cursor:pointer;color:#fff;}
 .no-show{padding:5px 8px;background:#e4dccb;font-size:10px;color:#857a66;text-align:center;border-top:1px solid #ddd3bf;font-style:italic;}
 .notice{text-align:center;font-size:10px;color:#8f8a80;margin-top:10px;line-height:1.6;padding:0 8px;}
@@ -107,22 +108,25 @@ body{font-family:'Noto Sans KR',sans-serif;color:var(--parch);min-height:100vh;p
 .cap-logo{display:block;width:200px;max-width:56%;margin:0 auto;}
 .cap-sub{margin-top:10px;font-size:11px;font-weight:700;color:var(--bronze-l);}
 .cap-sub b{font-family:'Cinzel',serif;font-weight:700;font-size:11.5px;letter-spacing:1px;margin-right:6px;}
-.cast-wrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;}
-.role-block{width:100%;padding:0 3px;}
-.role-block.half{width:50%;}
-.role-block.quarter{width:25%;}
-.role-head{display:flex;align-items:center;justify-content:center;gap:10px;margin:18px 2px 9px;}
-.role-head::before,.role-head::after{content:'';flex:1;max-width:80px;height:1px;background:linear-gradient(90deg,transparent,var(--bronze));}
-.role-head::after{background:linear-gradient(90deg,var(--bronze),transparent);}
-.role-head .rk{font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:15px;color:var(--parch);letter-spacing:1px;white-space:nowrap;line-height:1.1;text-align:center;}
-.role-head .re{display:block;white-space:nowrap;font-family:'Cinzel',serif;font-size:8px;letter-spacing:2.5px;color:var(--bronze);font-weight:700;margin-top:4px;}
-.counting-box{display:flex;justify-content:center;gap:7px;margin:0 auto;}
-.count-card{flex:1 1 0;max-width:132px;text-align:center;}
-.wcard{position:relative;background:var(--parch);border-radius:3px;padding:5px 5px 8px;border:1px solid var(--bronze);box-shadow:0 4px 12px rgba(0,0,0,0.35);}
-.wcard .ph{width:100%;aspect-ratio:4/5;border-radius:2px;background-size:cover;background-position:center top;background-color:#26314a;margin-bottom:6px;}
-.wcard .wn{font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:13.5px;color:var(--ink);}
-.wcard .wc{margin-top:3px;font-family:'Cinzel',serif;font-weight:700;font-size:21px;line-height:1;color:var(--bronze-d);}
-.wcard .cnt-of{font-size:11px;color:#9c8f77;margin-left:1px;}
+.cast-wrap{display:block;}
+.bd-role{display:flex;align-items:center;justify-content:center;gap:12px;margin:22px 0 12px;}
+.bd-role::before,.bd-role::after{content:'';flex:0 0 22%;height:1px;}
+.bd-role::before{background:linear-gradient(90deg,transparent,var(--bronze));}
+.bd-role::after{background:linear-gradient(270deg,transparent,var(--bronze));}
+.bd-role-t{font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:19px;color:var(--bronze-l);letter-spacing:3px;text-indent:3px;text-align:center;line-height:1.1;}
+.bd-role-t small{display:block;font-family:'Cinzel',serif;font-size:8px;letter-spacing:3px;color:var(--bronze);font-weight:700;margin-top:5px;}
+.bd-cast{display:flex;justify-content:center;gap:12px;}
+.bd-cast .count-card{flex:0 0 calc((100% - 24px)/3);max-width:150px;min-width:0;text-align:center;}
+.ac-frame{position:relative;padding:4px;background:#0f1421;border:1.5px solid var(--bronze);box-shadow:inset 0 0 0 1px rgba(214,187,138,0.25);}
+.ac-frame .cn{position:absolute;width:7px;height:7px;background:var(--bronze-l);transform:rotate(45deg);z-index:2;}
+.ac-frame .cn.a{left:-4px;top:-4px;}.ac-frame .cn.b{right:-4px;top:-4px;}
+.ac-frame .cn.c{left:-4px;bottom:-4px;}.ac-frame .cn.d{right:-4px;bottom:-4px;}
+.ac-photo{position:relative;width:100%;padding-top:125%;background-size:cover;background-position:center;background-repeat:no-repeat;background-color:#1a2133;}
+.ac-name{position:absolute;left:4px;right:4px;bottom:4px;padding:18px 0 6px;text-align:center;color:#f4efe5;
+  font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:13px;letter-spacing:4px;text-indent:4px;
+  background:linear-gradient(180deg,rgba(10,13,22,0),rgba(10,13,22,0.82));}
+.ac-cnt{margin-top:8px;font-family:'Cinzel',serif;font-size:25px;font-weight:700;line-height:1;color:var(--bronze-l);}
+.ac-cnt .cnt-of{font-size:0.56em;color:var(--bronze);margin-left:2px;}
 .ac-join{display:block;font-size:8px;color:var(--bronze-l);margin-top:2px;}
 
 /* 페어 정산 (티켓형) */
@@ -180,17 +184,16 @@ body{font-family:'Noto Sans KR',sans-serif;color:var(--parch);min-height:100vh;p
   .fb2{font-size:12px;padding:5px 13px;}
   .fgroup{grid-template-columns:86px 1fr;}
   .fgl{font-size:12px;}
-  .row{grid-template-columns:80px repeat(3,minmax(0,1fr)) 30px;gap:4px;padding:8px 10px 7px;}
+  .row{grid-template-columns:78px repeat(3,minmax(0,1fr)) 110px 28px;gap:5px;padding:8px 10px 7px;}
   .row.header-row .cell{font-size:13px;}
   .cell.info .d{font-size:13px;}.cell.info .w{font-size:10px;}
   .pill{font-size:12.5px;padding:2px 8px;}
   .fb{font-size:8px;}
   .event-tag{font-size:9px;}
   .copy-btn{font-size:14px;}
-  .seat-input{width:110px;font-size:10.5px;}
+  .seat-input{font-size:10.5px;}
   .cap-logo{width:240px;}
-  .role-head .rk{font-size:18px;}.role-head .re{font-size:9px;}
-  .wcard .wn{font-size:15px;}.wcard .wc{font-size:26px;}
+  .bd-role-t{font-size:22px;}.ac-name{font-size:16px;}.ac-cnt{font-size:31px;}
   .cap-total .tn{font-size:54px;}
 }
 </style>
@@ -406,7 +409,7 @@ document.getElementById('filters').innerHTML=
 
 /* ---------- render: table ---------- */
 (function(){
-  let html=`<div class="row header-row"><div class="cell info">일정</div>${ROLES.map(r=>`<div class="cell">${r.label}</div>`).join('')}<div class="cell"></div></div>`;
+  let html=`<div class="row header-row"><div class="cell info">일정</div>${ROLES.map(r=>`<div class="cell">${r.label}</div>`).join('')}<div class="cell">좌석</div><div class="cell"></div></div>`;
   let prev=null;
   SHOW_LIST.forEach(s=>{
     const cur=new Date(s.y,s.m-1,s.d);
@@ -431,11 +434,11 @@ document.getElementById('filters').innerHTML=
     html+=`<div class="row" data-sid="${s.sid}">
       <div class="cell info ${dc}"><div class="d">${s.m}/${String(s.d).padStart(2,'0')}</div><div class="w">${DOW[s.dow]} ${s.time}</div>${ev}</div>
       ${cells}
-      <div class="cell"><button class="copy-btn" onclick="copyCast('${s.sid}')" title="복사">⚔️</button></div>
-      <div class="seat-line">
+      <div class="cell seat-cell">
+        <div class="seat-input-row"><input class="seat-input" id="inp-${s.sid}" inputmode="text" enterkeyhint="done" autocomplete="off" autocapitalize="characters" placeholder="E-12"><button class="seat-ok-btn" onclick="confirmSeat('${s.sid}')">✓</button></div>
         <div class="seat-tags" id="tags-${s.sid}"></div>
-        <div class="seat-input-row"><input class="seat-input" id="inp-${s.sid}" inputmode="text" enterkeyhint="done" autocomplete="off" autocapitalize="characters" placeholder="좌석 E-12"><button class="seat-ok-btn" onclick="confirmSeat('${s.sid}')">✓</button></div>
       </div>
+      <div class="cell"><button class="copy-btn" onclick="copyCast('${s.sid}')" title="복사">⚔️</button></div>
     </div>`;
   });
   document.getElementById('tableWrap').innerHTML=html;
@@ -444,12 +447,10 @@ document.getElementById('filters').innerHTML=
 /* ---------- render: counting cards ---------- */
 const ROLE_EN={achilles:'ACHILLES',patroclus:'PATROCLUS',hector:'HECTOR'};
 const PHOTO={'박규원':'parkgyuwon','신주협':'shinjuhyeop','박준형':'parkjunhyung','반정모':'banjeongmo','조은성':'joeunseong','김재한':'kimjaehan','이동수':'leedongsu','조민호':'jominho','신수빈':'singyubin'};
-const ph=a=>PHOTO[a]?`<div class="ph" style="background-image:url(photos/${PHOTO[a]}.webp)"></div>`:'';
-document.getElementById('countingSection').innerHTML=ROLES.map(r=>{
-  const cls=r.actors.length===1?' quarter':r.actors.length===2?' half':'';
-  return `<div class="role-block${cls}"><div class="role-head"><span class="rk">${r.label}<span class="re">${ROLE_EN[r.key]||''}</span></span></div><div class="counting-box" id="box-${r.key}">${
-    r.actors.map((a,i)=>`<div class="count-card" id="card-${r.key}-${i}"><div class="wcard">${ph(a)}<div class="wn">${a}</div><div class="wc"><span id="cnt-${r.key}-${i}">0</span><span id="tot-${r.key}-${i}" class="cnt-of">/0</span></div></div>${JOIN_NOTE[ak(r.key,a)]?`<span class="ac-join">${JOIN_NOTE[ak(r.key,a)]}</span>`:''}</div>`).join('')
-  }</div></div>`;}).join('');
+const ph=a=>`<div class="ac-photo" style="background-image:url(photos/${PHOTO[a]||''}.webp)"></div>`;
+document.getElementById('countingSection').innerHTML=ROLES.map(r=>`<div class="bd-role"><span class="bd-role-t">${r.label}<small>${ROLE_EN[r.key]||''}</small></span></div><div class="bd-cast counting-box" id="box-${r.key}">${
+  r.actors.map((a,i)=>`<div class="count-card" id="card-${r.key}-${i}"><div class="ac-frame"><i class="cn a"></i><i class="cn b"></i><i class="cn c"></i><i class="cn d"></i>${ph(a)}<div class="ac-name">${a}</div></div><div class="ac-cnt"><span id="cnt-${r.key}-${i}">0</span><span id="tot-${r.key}-${i}" class="cnt-of">/0</span></div>${JOIN_NOTE[ak(r.key,a)]?`<span class="ac-join">${JOIN_NOTE[ak(r.key,a)]}</span>`:''}</div>`).join('')
+}</div>`).join('');
 
 /* ===================================================================== */
 const showSeats=(()=>{try{return JSON.parse(localStorage.getItem(SEAT_KEY)||'{}');}catch(e){return {};}})();
